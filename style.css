@@ -449,3 +449,10 @@ section {
 .navbar {
   border-bottom: 1px solid #334155;
 }
+.profile-photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #00bcd4;
+}
