@@ -1,91 +1,147 @@
-
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>My Developer Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head> 
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sree Ram – Web Developer & AppSec enthusiast from Chennai. Projects, experience and contact.">
+  <title>Sree Ram | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
 
 <body>
 
-    <!-- Navigation Bar -->
-   <nav class="navbar">
-  <a href="#home" class="logo">My Portfolio</a>
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <a href="#home" class="logo">Sree Ram</a>
 
-  <div class="nav-links">
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-  </div>
-</nav>
+    <div class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
 
-    <!-- Home Section -->
-    <section id="home">
+  <!-- Home Section -->
+  <section id="home">
     <img src="profile.jpg" alt="Sree Ram" class="profile-photo">
-  <p class="hero-tag">WELCOME TO MY PORTFOLIO</p>
-  <h1>Hi, I'm <span>Sree Ram</span></h1>
-  <h2>Aspiring Web Developer</h2>
-  <p class="hero-description">
-    I build creative and useful web projects while learning new technologies.
-  </p>
-  <a class="hero-button" href="#projects">Explore My Projects</a>
-</section>
-
-    <!-- About Section -->
-    <section id="about">
-        <h2>About Me</h2>
-
-        <p>
-            I am a student interested in web development.
-            I enjoy learning new technologies and
-            creating useful applications.
-        </p>
-    </section>
-
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>My Skills</h2>
-
-        <ul>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JavaScript</li>
-            <li>Python</li>
-        </ul>
-    </section>
-
-    <!-- Projects Section -->
-    
-<!-- Projects Section -->
-<section id="projects">
-  <h2>My Projects</h2>
-  <div class="project-container" id="project-list"></div>
+    <p class="hero-tag">WELCOME TO MY PORTFOLIO</p>
+    <h1>Hi, I'm <span>Sree Ram</span></h1>
+    <h2>Web Developer | AppSec Enthusiast</h2>
+    <p class="hero-description">
+      I build useful web projects and secure APIs, and I'm always learning new technologies.
+    </p>
+    <div class="hero-buttons">
+      <a class="hero-button" href="#projects">Explore My Projects</a>
+      <a class="hero-button btn-outline" href="resume.pdf" download>Download Resume</a>
+    </div>
   </section>
 
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      I'm Sree Ram R.S, a student at Jeppiaar Institute of Technology, Chennai.
+      I enjoy building web applications and I'm especially interested in application security,
+      from finding API vulnerabilities to fixing them. I'm currently looking for internship
+      opportunities where I can learn and contribute.
+    </p>
+  </section>
 
-    <!-- Contact Section -->
-   <section id="contact">
-  <h2>Contact Me</h2>
-  <p>Interested in working together? Feel free to contact me.</p>
-  <p>Email: <a href="mailto:ssreeram821@gmail.com">ssreeram821@gmail.com</a></p>
-  <p>
-    GitHub:
-    <a href="https://github.com/045Sreeram" target="_blank">
-      Visit my GitHub
-    </a>
-  </p>
-</section>
+  <!-- Skills Section -->
+  <section id="skills">
+    <h2>My Skills</h2>
 
-    <footer>
-        <p>© 2026 My Developer Portfolio</p>
-    </footer>
-<script src="script.js"></script>
+    <div class="skill-groups">
+      <div class="skill-group">
+        <h3>Frontend</h3>
+        <ul>
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3>Programming</h3>
+        <ul>
+          <li>Python</li>
+          <li>JavaScript</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3>Security</h3>
+        <ul>
+          <li>API Security</li>
+          <li>IDOR / BOLA Testing</li>
+          <li>Session Security</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3>Tools</h3>
+        <ul>
+          <li>Git & GitHub</li>
+          <li>VS Code</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section id="experience">
+    <h2>Experience</h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <h3>AppSec Intern – Cadence Engine</h3>
+        <ul>
+          <li>Tested APIs for authorization flaws like IDOR/BOLA and fixed them</li>
+          <li>Implemented zero-trust API authorization and secure session handling</li>
+          <li>Protected sensitive user data (PII) in API responses</li>
+        </ul>
+      </div>
+
+      <div class="timeline-item">
+        <h3>JavaScript Intern – Cognifyz</h3>
+        <ul>
+          <li>Completed a series of JavaScript projects</li>
+          <li>Strengthened core JavaScript and DOM skills</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-container" id="project-list"></div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Interested in working together? Feel free to reach out.</p>
+
+    <div class="contact-links">
+      <a href="mailto:ssreeram821@gmail.com">Email</a>
+      <a href="https://github.com/045Sreeram" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/sree-ram-r-s-7b84b43a2/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+
+    <p class="contact-email">ssreeram821@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>© 2026 Sree Ram. All rights reserved.</p>
+  </footer>
+
+  <script src="projects.js"></script>
+  <script src="script.js"></script>
 </body>
-</html>
 
+</html>
